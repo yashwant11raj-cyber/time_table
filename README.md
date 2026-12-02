@@ -109,9 +109,18 @@ timetable.html
         background-color: #c8f7c5;
         font-weight: bold;
       }
+      .header-img {
+        display: block;
+        width: 100%;
+        max-height: 250px;
+        object-fit: cover;
+      }
     </style>
   </head>
   <body>
+    <header>
+      <img src="header.jpeg" alt="College header banner" class="header-img" />
+    </header>
     <h1>Student Timetable - Semester 1</h1>
     <table class="timetable-main">
       <caption>
@@ -245,9 +254,9 @@ timetable.html
 # OUTPUT
 
 Weekly Timetable Output:
-![Weekly Timetable details](<Experiment-4/Screenshot 2026-11-26 101953.png>)
+![Weekly Timetable details](<Experiment-4/Screenshot 2026-12-02 110313.png>)
 Subject details Output:
-![Subject details](<Experiment-4/Screenshot 2026-11-26 102003.png>)
+![Subject details](<Experiment-4/Screenshot 2026-12-02 110323.png>)
 
 # RESULT
 
